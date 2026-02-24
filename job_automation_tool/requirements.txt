@@ -1,0 +1,18 @@
+# Job Search & Auto-Application Tool
+# Python 3.10+ required
+
+# Web Automation
+playwright==1.49.1
+playwright-stealth==1.0.6
+
+# Excel Data Handling
+pandas==2.2.3
+openpyxl==3.1.5
+
+# LLM Integration
+emergentintegrations>=0.1.0
+python-dotenv==1.0.1
+
+# Utilities
+requests==2.32.3
+difflib  # Standard library, no install needed
