@@ -15,4 +15,3 @@ python-dotenv==1.0.1
 
 # Utilities
 requests==2.32.3
-difflib  # Standard library, no install needed
